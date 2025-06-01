@@ -14,10 +14,10 @@
 
 ### Bundled fonts and scons
 
-OPTIONAL: Consider updating Scons-local to [latest release](https://scons.org/tag/releases.html): The last SCons update was 4.8.1.
+OPTIONAL: Consider updating Scons-local to [latest release](https://scons.org/tag/releases.html): The last SCons update was 4.9.1.
     
 ```sh
-curl -OL http://prdownloads.sourceforge.net/scons/scons-local-4.8.1.tar.gz 
+curl -OL http://prdownloads.sourceforge.net/scons/scons-local-4.9.1.tar.gz 
 rm -rf scons
 tar xvf scons-local-*.zip -d scons/
 rm scons-local-*.tar.gz
