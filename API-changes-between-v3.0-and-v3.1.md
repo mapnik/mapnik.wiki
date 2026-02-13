@@ -26,14 +26,13 @@ SELECT ... WHERE trait = !@variable!
 
 - `load_map()` with `strict=true` throws an exception on duplicate style names (refs [#3770](https://github.com/mapnik/mapnik/pull/3770), [#3917](https://github.com/mapnik/mapnik/pull/3917)).
 
-## Added
+## Added post v3.1.0 release (NOTE: should be moved to v3.1.0..v4.x.x)  
 
- - PGraster: Variable interpolation just like PostGIS plugin (refs [#3618](https://github.com/mapnik/mapnik/pull/3618)).
- - PostGIS & PGraster: Datasource parameter `application_name` (refs [#3984](https://github.com/mapnik/mapnik/pull/3984)).
- - Geobuf input plugin (refs [3715](https://github.com/mapnik/mapnik/pull/3715)).
- - Layers can be nested, `comp-op` and `opacity` on Layer level are supported (refs [3474](https://github.com/mapnik/mapnik/pull/3474)).
- - `extend` option of TextSymbolizer (refs [3512](https://github.com/mapnik/mapnik/pull/3512)).
- - Text simple placement `C` for no displacement (refs [#3596](https://github.com/mapnik/mapnik/pull/3596)).
- - `angled-point` placement of MarkersSymbolizer (refs [3782](https://github.com/mapnik/mapnik/pull/3782)).
+ - ~PGraster: Variable interpolation just like PostGIS plugin (refs [#3618](https://github.com/mapnik/mapnik/pull/3618)).~
+ - ~PostGIS & PGraster: Datasource parameter `application_name` (refs [#3984](https://github.com/mapnik/mapnik/pull/3984)).~
+ - ~Geobuf input plugin (refs [3715](https://github.com/mapnik/mapnik/pull/3715)).~
+ - ~Layers can be nested, `comp-op` and `opacity` on Layer level are supported (refs [3474](https://github.com/mapnik/mapnik/pull/3474)).~
+ - ~`extend` option of TextSymbolizer (refs [3512](https://github.com/mapnik/mapnik/pull/3512)).~
+ - ~Text simple placement `C` for no displacement (refs [#3596](https://github.com/mapnik/mapnik/pull/3596)).~
+ - ~`angled-point` placement of MarkersSymbolizer (refs [3782](https://github.com/mapnik/mapnik/pull/3782)).~
 
-TODO
